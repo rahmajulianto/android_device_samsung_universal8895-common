@@ -1,0 +1,2 @@
+# Allow secril_config_svc to read /efs/factory.prop (labeled factoryprop_efs_file)
+allow secril_config_svc factoryprop_efs_file:file r_file_perms;
